@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carousel</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body data-bs-theme="dark">
+    <h1 class="text-center text-danger m-3">Carousel</h1>
+
+    <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+      <!-- Inner -->
+      <div class="carousel-inner">
+        <div class="carousel-item " data-bs-interval="3000">
+          <img
+            src="https://images.pexels.com/photos/2166643/pexels-photo-2166643.jpeg"
+            alt="Bali"
+            class="w-100"
+          />
+
+          <div class="carousel-caption text-white">
+            <h2>Bali</h2>
+            <p>Nature meets with fun</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000">
+          <img
+            src="https://images.pexels.com/photos/2916337/pexels-photo-2916337.jpeg"
+            alt="Java"
+            class="w-100"
+          />
+          <div class="carousel-caption text-white">
+            <h2>Java</h2>
+            <p>Not only coding language but more</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="3000">
+          <img
+            src="https://images.pexels.com/photos/2893670/pexels-photo-2893670.jpeg"
+            alt="Jakarta"
+            class="w-100"
+          />
+          <div class="carousel-caption text-black">
+            <h2>Jakarta</h2>
+            <p>Experience the Asian culture</p>
+          </div>
+        </div>
+        <div class="carousel-item active" data-bs-interval="3000">
+          <img
+            src="https://images.pexels.com/photos/16592319/pexels-photo-16592319.jpeg"
+            alt="Chiang Mai"
+            class="w-100"
+          />
+          <div class="carousel-caption text-white">
+            <h2>Chiang Mai</h2>
+            <p>Green never been greener</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- İleri ve Geri Tuşları -->
+      <button
+        class="carousel-control-prev"
+        data-bs-slide="prev"
+        data-bs-target="#carousel"
+        type="button"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+
+      <button
+        class="carousel-control-next"
+        data-bs-slide="next"
+        data-bs-target="#carousel"
+        type="button"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+
+      <!-- Indicatorlar -->
+      <div class="carousel-indicators">
+        <button
+          class="active"
+          type="button"
+          data-bs-target="#carousel"
+          data-bs-slide-to="0"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carousel"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carousel"
+          data-bs-slide-to="2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carousel"
+          data-bs-slide-to="3"
+        ></button>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offcanvas</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body data-bs-theme="dark">
+    <h1 class="text-center text-danger m-3">Offcanvas</h1>
+
+    <button
+      class="btn btn-danger ms-5 my-3"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasId"
+    >
+      Offcanvas Button
+    </button>
+
+    <!-- Açılıp Kapanacak Offcanvas -->
+    <div class="offcanvas offcanvas-end" id="offcanvasId" tabindex="-1">
+      <!-- Offcanvas Header -->
+      <div class="offcanvas-header">
+        <p class="h2 offcanvas-title">Offcanvas'a Hoşgeldiniz.</p>
+        <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <!-- Offcanvas Body -->
+      <div class="offcanvas-body">
+        <p>
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Illo ipsum
+          cum mollitia nihil nisi, optio sit sapiente quos! Magnam nulla, dicta
+          eius quasi excepturi vero aliquam! Culpa voluptatum quasi fuga?
+        </p>
+
+        <ul class="navbar-nav text-center">
+          <li class="nav-item">
+            <a href="" class="nav-link">Home</a>
+          </li>
+           <li class="nav-item">
+            <a href="" class="nav-link">Products</a>
+          </li>
+           <li class="nav-item">
+            <a href="" class="nav-link">Blog</a>
+          </li>
+           <li class="nav-item">
+            <a href="" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

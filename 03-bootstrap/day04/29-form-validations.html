@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validations</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body data-bs-theme="dark">
+    <h1 class="text-center text-danger m-3">Form Validations</h1>
+
+    <form class="container needs-validation" novalidate>
+      <div class="row">
+        <div class="col-6 mb-3">
+          <label for="ad" class="form-label">Ad</label>
+          <input
+            type="text"
+            id="ad"
+            name="ad"
+            placeholder="Adınızı giriniz"
+            class="form-control"
+            required
+          />
+          <!-- Validasyona aykırı bir durum olduğunda çıkacak yazı -->
+          <div class="invalid-feedback">Ad kısmı boş bırakılamaz!</div>
+          <!-- Validasyona uygun olduğunda çıkacak yazı -->
+          <div class="valid-feedback">Süper!!!</div>
+        </div>
+
+        <div class="col-6 mb-3">
+          <label for="soyad" class="form-label">Soyad</label>
+          <input
+            type="text"
+            id="soyad"
+            name="soyad"
+            placeholder="Soyadınızı giriniz"
+            class="form-control"
+            required
+          />
+          <div class="invalid-feedback">Soyad kısmı boş bırakılamaz!</div>
+          <div class="valid-feedback">Süper!!!</div>
+        </div>
+
+        <div class="col-12 mb-3 d-flex gap-4">
+          <div class="form-check">
+            <input
+              type="checkbox"
+              class="form-check-input"
+              id="privacy"
+              name="privacy"
+            />
+            <label for="privacy">Gizlilik Sözleşmesi</label>
+          </div>
+          <div class="form-check">
+            <input
+              type="checkbox"
+              class="form-check-input"
+              id="purchase"
+              name="purchase"
+            />
+            <label for="purchase">Satış Sözleşmesi</label>
+          </div>
+
+          <div class="form-check">
+            <input
+              type="checkbox"
+              class="form-check-input"
+              id="kvkk"
+              name="kvkk"
+              required
+            />
+            <label for="kvkk"> KVKK * </label>
+            <div class="invalid-feedback ">
+                Zorunlu
+            </div>
+            <div class="valid-feedback">
+                Onay alındı
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 btn-group">
+          <button class="btn btn-danger" type="reset">Temizle</button>
+          <button class="btn btn-success" type="submit">Gönder</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- Bootstrap validation'larını kullanabilmek için aşağıdaki script'i eklememiz gerekir. -->
+    <script>
+      // Example starter JavaScript for disabling form submissions if there are invalid fields
+      (() => {
+        "use strict";
+
+        // Fetch all the forms we want to apply custom Bootstrap validation styles to
+        const forms = document.querySelectorAll(".needs-validation");
+
+        // Loop over them and prevent submission
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+
+              form.classList.add("was-validated");
+            },
+            false
+          );
+        });
+      })();
+    </script>
+  </body>
+</html>
